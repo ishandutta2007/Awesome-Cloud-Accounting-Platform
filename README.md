@@ -1,28 +1,17 @@
+![Awesome Cloud Accounting Platform Banner](assets/banner.svg)
+
 # Awesome-Cloud-Accounting-Platform
 
 ## Top Cloud Accounting Platform Tools Ecosystem
 
-
-
-
-
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Accounting-Platform?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Accounting-Platform/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Accounting-Platform?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Accounting-Platform/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -116,7 +105,7 @@ This repository tracks the modern cloud accounting platform landscape across two
 
 
 
-> The global cloud accounting software market is valued at approximately **$22.5 billion–$23.5 billion** in 2026 and is projected to surpass **$35.8 billion–$38.7 billion by 2031–2033** (**8.1%–8.85% CAGR**), with cloud deployments representing over **68% of total accounting software adoption**. Global platform leaders (**Intuit QuickBooks**, **Xero**, **Sage**, **Zoho Books**, **Oracle NetSuite**) dominate commercial SMB and mid-market ecosystems, while open-source platforms (**Akaunting**, **Odoo**, **ERPNext**, **Invoice Ninja**, **Bigcapital**, **Firefly III**) empower businesses and developers to self-host full-featured accounting without recurring per-user fees.
+> The global cloud accounting software market is valued at approximately **$22.5 billion–$23.5 billion** in 2026 and is projected to surpass **$35.8 billion–$38.7 billion by 2031–2033** (**8.1%–8.85% CAGR**), with cloud deployments representing over **68% of total accounting software adoption**. The sector is **moderately concentrated** at the top—dominated by global leaders (**Intuit QuickBooks**, **Xero**, **Sage**, **Zoho Books**, and **Oracle NetSuite**) across SMB and enterprise ecosystems—while remaining **moderately fragmented** across regional tax/e-invoicing compliance niches and self-hosted open-source accounting platforms (**Odoo**, **ERPNext**, **Akaunting**, **Invoice Ninja**, **Firefly III**, **Bigcapital**).
 
 
 
@@ -153,3 +142,50 @@ Below is a detailed comparison of commercial Cloud Accounting Platforms. Platfor
 | **[FreshBooks](https://freshbooks.com)** | **$1B+ Valuation** ($130M+ raised, unicorn) | 🧾 Service-oriented cloud accounting and invoicing software tailored for agencies, consultants, and small businesses. | Double-entry accounting, time tracking, retainers, automated expense capture, reports | **$19/month** (Lite; $33 Plus; $60 Premium; frequent introductory discounts) | **No permanent free tier**; **30-day free trial** with full double-entry accounting access |
 
 | **[Wave](https://waveapps.com)** | **~$405M Acquisition Scale** (Acquired by H&R Block) | 🌊 Accessible cloud accounting, invoicing, and receipt scanning built specifically for freelancers and solo entrepreneurs. | Double-entry accounting, unlimited invoicing, cash/accrual reports, optional payroll | **$0/month** (Starter) or **$16/month** (Pro plan with automated bank imports) | **Permanent Free Tier**: Core accounting, Chart of Accounts, and unlimited invoicing at **$0/mo** |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Primary Focus & Stack | Key Accounting & Financial Features |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | 🏢 Full-suite open-source ERP & accounting (`Python`, `PostgreSQL`) | Double-entry bookkeeping, AI invoice digitization, multi-currency, bank sync, localized tax |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | 🌐 Modular open-source ERP & financial accounting (`Python`, `Frappe`) | Multi-company GL, AP/AR, asset management, budgeting, GST/VAT compliance |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | 💰 Self-hosted personal & small-business finance manager (`PHP`, `Laravel`) | Double-entry ledger, budgets, recurring transactions, rules engine, REST API |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | 🧾 Open-source invoicing, expenses & time tracking (`PHP`, `Laravel`, `Flutter`) | Automated recurring invoices, 40+ payment gateways, client portal, quotes & tasks |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | 📒 Free, online & self-hosted SMB accounting software (`PHP`, `Laravel`) | Cashflow tracking, invoicing, expense management, vendor bills, app marketplace |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | 📄 Open-source invoicing app for freelancers & SMBs (`PHP`, `Laravel`, `Vue`) | Custom PDF invoices, expense tracking, estimates, multi-currency, mobile apps |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | 📝 Plain-text double-entry accounting language (`Python`) | Git-friendly text ledgers, strict balance assertions, Fava web UI, multi-currency |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | ⌨️ Fast, cross-platform plain-text accounting (`Haskell`) | CLI, TUI & web interfaces, CSV/bank import rules, balance sheets, income statements |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | 🖥️ Mature desktop & small-business accounting (`C`, `Scheme`) | Double-entry accounting, scheduled transactions, QIF/OFX/HBCI import, payroll |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | 📘 Modern, offline-first desktop bookkeeping (`TypeScript`, `Electron`, `SQLite`) | Clean invoicing, journal entries, financial reports, zero cloud lock-in |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | 📊 Modern open-source cloud accounting & financial reporting (`TypeScript`, `Node.js`) | Double-entry GL, bank reconciliation, inventory, multi-currency, financial statements |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | ⚙️ Programmable financial ledger for fintechs & platforms (`Go`) | Immutable double-entry transactions, Numscript DSL, high-throughput event sourcing |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | 💼 Lightweight open-source invoicing & client management (`PHP`, `Symfony`) | Quotes, recurring invoices, payment gateway integrations, tax & discount rules |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Platform&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Platform&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated directory helpful, please consider giving the repository a ⭐ **Star** on GitHub and sharing it with your team!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to open a Pull Request or Issue to add new cloud accounting SaaS platforms, update pricing/free-tier details, or suggest open-source accounting repositories.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free-tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms on the respective vendor's official website.
